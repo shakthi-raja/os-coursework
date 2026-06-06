@@ -1,0 +1,13 @@
+# Compiled binaries and build output
+build/
+*.out
+*.o
+*.exe
+
+# Runtime files
+*.log
+core
+
+# IPC named pipes that may be created while testing
+myfifo
+*.fifo
